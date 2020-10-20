@@ -4,10 +4,11 @@
 ##### Already have git and github set up? Go to stage 4:
 ____________
 1. [Install Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) on your computer.
-<br />
-    Easiest way to do this on UNIX OS is to use the package manager [Homebrew](https://docs.brew.sh/Installation/) :
-    ``` brew install git ```
-<br />
+
+
+   *Easiest way to do this on UNIX OS is to use the package manager [Homebrew](https://docs.brew.sh/Installation/):* ``` brew install git ```
+
+
 
 2. Create a [github](https://github.com/) account.
 3. Set up git with your username and email. Follow this simplified guide [here](https://kbroman.org/github_tutorial/pages/first_time.html), including configuring your username and email associated with github and using an SSH key.
@@ -30,7 +31,6 @@ ___________
 5. Create a [.gitignore](https://www.pluralsight.com/guides/how-to-use-gitignore-file) file:
 
     - Create a new file called .gitignore
-    <br />
     *Note that any files with a "." in front of them are hidden. On Mac use Command+Shift+Dot to toggle between these files shown or hidden in Finder.*
     ```
     $ touch .gitignore
