@@ -5,4 +5,14 @@ Please find the current [timetable](https://teams.microsoft.com/l/file/EE7AA8AB-
 #### Coding Club Sessions:
 * Please browse the pages found at the tab on the right to view sessions written up as markdown docs.
 
-* Content for sessions not made into markdown files can also be found on [Microsoft Teams](https://teams.microsoft.com/_#/school/files/Coding%20club?threadId=19%3Ac424c64008714e978593e70c6171f95a%40thread.tacv2&ctx=channel&context=Coding%2520club%2520recordings%2520%2526%2520slides&rootfolder=%252Fsites%252FDepressionResearch%252FShared%2520Documents%252FCoding%2520club%252FCoding%2520club%2520recordings%2520%2526%2520slides) or in this [Github repo](https://github.com/AmeliaES/coding_club/tree/main/Sessions). *NB. Video recordings are only uploaded to Microsoft Teams.*
+* Content for sessions not made into markdown files can also be found on [Microsoft Teams](https://teams.microsoft.com/_#/school/files/Coding%20club?threadId=19%3Ac424c64008714e978593e70c6171f95a%40thread.tacv2&ctx=channel&context=Coding%2520club%2520recordings%2520%2526%2520slides&rootfolder=%252Fsites%252FDepressionResearch%252FShared%2520Documents%252FCoding%2520club%252FCoding%2520club%2520recordings%2520%2526%2520slides).
+
+_____
+#### Notes for contributors:
+If you would like to run a session or share some useful files (firstly, thank you!) and please do the following:
+* Save your files in the format "YYYY_MM_DD_short_description"
+* Upload your file contents to the [Microsoft Teams](https://teams.microsoft.com/_#/school/files/Coding%20club?threadId=19%3Ac424c64008714e978593e70c6171f95a%40thread.tacv2&ctx=channel&context=Coding%2520club%2520recordings%2520%2526%2520slides&rootfolder=%252Fsites%252FDepressionResearch%252FShared%2520Documents%252FCoding%2520club%252FCoding%2520club%2520recordings%2520%2526%2520slides) folder. **Please also update the contents.xlsx file located in this folder with a short description.**
+* If your file is small (eg. not a video) please can you also save your file in the **coding_club/Sessions/** directory. *Or ask Amelia to do this for you.*
+* If you have created a markdown file please also add it as wiki page to this repo. *Or ask Amelia to do this for you.*
+
+
