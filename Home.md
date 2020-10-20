@@ -6,8 +6,8 @@ Please find the current [timetable](https://teams.microsoft.com/l/file/EE7AA8AB-
 * Please browse the pages found at the tab on the right to view sessions written up as markdown docs.
 
 * Content for sessions not made into markdown files can also be found on [Microsoft Teams](https://teams.microsoft.com/_#/school/files/Coding%20club?threadId=19%3Ac424c64008714e978593e70c6171f95a%40thread.tacv2&ctx=channel&context=Coding%2520club%2520recordings%2520%2526%2520slides&rootfolder=%252Fsites%252FDepressionResearch%252FShared%2520Documents%252FCoding%2520club%252FCoding%2520club%2520recordings%2520%2526%2520slides).
-____
-If there's a topic you would like to be covered in a session please raise this by creating a new [Issue](https://github.com/AmeliaES/coding_club/issues).
+
+* If there's a topic you would like to be covered in a session please raise this by creating a new [Issue](https://github.com/AmeliaES/coding_club/issues).
 
 
 _____
